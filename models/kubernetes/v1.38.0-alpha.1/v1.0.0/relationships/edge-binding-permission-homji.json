@@ -54,11 +54,13 @@
                   "mutatedRef": [
                     [
                       "configuration",
+                      "spec",
                       "roleRef",
                       "kind"
                     ],
                     [
                       "configuration",
+                      "spec",
                       "roleRef",
                       "name"
                     ]
@@ -94,21 +96,10 @@
                   "mutatedRef": [
                     [
                       "configuration",
-                      "subjects",
-                      "_",
-                      "kind"
-                    ],
-                    [
-                      "configuration",
+                      "spec",
                       "subjects",
                       "_",
                       "name"
-                    ],
-                    [
-                      "configuration",
-                      "subjects",
-                      "_",
-                      "namespace"
                     ]
                   ]
                 }
@@ -119,16 +110,7 @@
                   "kind": "self",
                   "mutatorRef": [
                     [
-                      "component",
-                      "kind"
-                    ],
-                    [
                       "displayName"
-                    ],
-                    [
-                      "configuration",
-                      "metadata",
-                      "namespace"
                     ]
                   ]
                 }
